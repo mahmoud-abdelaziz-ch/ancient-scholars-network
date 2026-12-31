@@ -1,0 +1,4 @@
+Severity,Code,Entity,ID,File,Row,Message
+WARNING,W_FUZZY_DUP,persons,P_050/P_058,persons.csv,59,Mögliche Dublette: 'Theophilus I of Alexandria' vs. 'Theophilus of Alexandria' (Ähnlichkeit 0.96).
+ERROR,E_DUP_REL,relationships,R_109,relationships.csv,110,"Doppelte Beziehung: (P_047 -> P_048, 'teacher of')."
+ERROR,E_DUP_REL,relationships,R_124,relationships.csv,125,"Doppelte Beziehung: (P_050 -> P_049, 'blood relative of')."

@@ -1,0 +1,13 @@
+# Python / Cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Lokale/generierte Ausgaben & temporäre Dateien
+*.html
+.DS_Store
+Thumbs.db
+
+# Alte Windows-Binaries (falls noch im Ordner)
+*.exe
